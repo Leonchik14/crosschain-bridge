@@ -63,6 +63,19 @@ cast call 0x8464135c8F25Da09e49BC8782676a84730C318bC "balanceOf(address)(uint256
 
 Токены успешно перемещены, общее предложение сохранено.
 
+## Результаты юнит-тестов
 
+Тесты написаны на Foundry и проверяют корректность работы функций `deposit` и `redeem`.
 
+Результат запуска:
+```
+[⠑] Compiling...
+No files changed, compilation skipped
+
+Ran 1 test for test/Bridge.t.sol:BridgeTest
+[PASS] test_DepositAndRedeem() (gas: 166004)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 907.70µs (210.10µs CPU time)
+
+Ran 1 test suite in 26.55
+```
 
